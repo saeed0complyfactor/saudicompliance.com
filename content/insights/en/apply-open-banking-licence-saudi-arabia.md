@@ -61,7 +61,7 @@ Open banking runs on customer account data. Article 37 of the Payments Implement
 
 The Personal Data Protection Law (Royal Decree M/19; secondary sources report an amendment by Royal Decree M/148) applies alongside SAMA's rules. Those sources also report that it has been fully enforceable since 14 September 2024 and describe the practical duties: controller registration on SDAIA's National Data Governance Platform, a data protection officer, transfer assessments and 72-hour breach notices.
 
-Draft amendments to the PDPL Implementing Regulations were reported by Clyde & Co to be on consultation from 6 October to 5 November 2026, proposing default storage inside the Kingdom and mandatory controller registration. They are still a draft. See [PDPL compliance](@/pdpl-compliance-saudi-arabia/).
+SDAIA put draft amendments to the PDPL Implementing Regulations out for comment on [Istitlaa](https://istitlaa.scbc.gov.sa/en/Transportation/NDMO/IRofPDPLAmendments2/Pages/default.aspx) from 6 October to 5 November 2026, proposing in-Kingdom storage by default and mandatory controller registration. They are still a draft; our [guide to the draft amendments](@/insights/sdaia-pdpl-implementing-regulation-draft-amendments/) covers each proposal. See [PDPL compliance](@/pdpl-compliance-saudi-arabia/).
 
 ### SAMA and NCA cyber frameworks
 
