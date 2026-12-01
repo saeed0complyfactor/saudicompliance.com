@@ -3,7 +3,7 @@ title: Licensed Finance and BNPL Companies in Saudi Arabia, 2026
 h1: What SAMA's <em>register</em> shows about finance licences in 2025 and 2026
 description: SAMA put licensed finance companies at 80 on 22 Nov 2026, up from 62 at end-2024. BNPL and consumer microfinance led new licences. Register data.
 date: 2026-11-20
-updated: 2026-11-28
+updated: 2026-12-01
 hero: papers-review
 service: @/licensing/finance-company-licence/
 service_label: Finance company licence support
@@ -13,9 +13,11 @@ As of 20 November 2026, [SAMA's register of licensed finance entities](https://w
 
 > **Key takeaways** Nine companies on the register hold BNPL as an activity, five of them as their only activity. Fifteen list debt-based crowdfunding, and 13 list one of the two consumer microfinance activities. SAMA announced seven finance aggregation licences over the same period, and the register now lists 11 aggregators. No finance company licence was announced between 30 August and 22 November 2026, when SAMA announced two (see the update below).
 
-## Update, 23 November 2026
+## Updates since 20 November 2026
 
 On 22 November 2026 SAMA announced two more finance company licences. It [licensed Neo](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1174.aspx) for consumer microfinance through financial technology, putting the total at 79, and then [licensed Izdihar Financing Company](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1175.aspx) for SME finance, putting it at 80. The Arabic releases give the same totals. When we checked on 23 November 2026, the Finance register still showed 91 entries and did not yet list either company. On 28 November 2026 it showed 92 entries: Neo had been added under licence number 122/أش/202611, and Izdihar was not yet listed. The tables and counts below are our 20 November 2026 snapshot and cover announcements up to that date.
+
+On 30 November 2026 SAMA announced two more licences. It [licensed Spark horizon](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1178.aspx) for consumer microfinance and BNPL, which it said brings the total number of licensed finance companies to 81, and it [licensed NextFin Solutions](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1177.aspx) to provide finance aggregation services. The NextFin release gives no total. We have not yet checked the register for either company.
 
 ## How we counted
 
@@ -84,7 +86,7 @@ The stated total rose by 16 while 22 licences were announced. Five announcements
 
 Some releases also give the number of companies in one activity, which lets us test the register:
 
-- Debt crowdfunding: SAMA counted 12 companies on 31 December 2024 and 14 on 24 November 2025, although we found only one debt crowdfunding licence announced between those dates (Madd Balas). Mansat Hima followed in July 2026, and the register lists 15.
+- Debt crowdfunding: SAMA counted 12 companies on 31 December 2024 and 14 on 24 November 2025, although we found only one debt crowdfunding licence announced between those dates (Madd Balas). Mansat Hima followed in July 2026, and the register lists 15. Our [SAMA vs CMA debt crowdfunding guide](@/insights/debt-crowdfunding-saudi-arabia-sama-vs-cma/) lists all 15.
 - Finance aggregation: SAMA counted 5 aggregators on 23 March 2025 and has announced six more since. The register lists 11.
 - Consumer microfinance: SAMA counted 12 companies offering consumer microfinance on 28 January 2026, and 11 on 28 April 2026, when it licensed Tak Mal for consumer microfinance through financial technology. The Arabic release ties the 11 to that activity (هذا النشاط), so the two counts may cover different activities. SAMA then licensed Credit Line in July 2026. The register lists 13 under its two consumer microfinance activities. We found no release that explains these movements.
 
@@ -149,3 +151,5 @@ The register and the totals above are SAMA's published data as of 20 November 20
 - [SAMA: Jil Aldaf Alajil, BNPL (30 August 2026)](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1167.aspx)
 - [SAMA: Neo, consumer microfinance through financial technology (22 November 2026)](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1174.aspx)
 - [SAMA: Izdihar Financing Company, SME finance (22 November 2026)](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1175.aspx)
+- [SAMA: NextFin Solutions, finance aggregation (30 November 2026)](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1177.aspx)
+- [SAMA: Spark horizon, consumer microfinance and BNPL, total 81 (30 November 2026)](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1178.aspx)

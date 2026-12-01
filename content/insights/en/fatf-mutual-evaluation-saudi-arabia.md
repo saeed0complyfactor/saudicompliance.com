@@ -3,7 +3,7 @@ title: FATF Mutual Evaluation Saudi Arabia 2026: Fintech Prep Guide
 h1: Saudi Arabia's FATF mutual evaluation: what fintechs should <em>prepare</em>
 description: FATF mutual evaluation of Saudi Arabia: onsite provisionally November 2026, plenary June 2027. What the 2018 report found and what fintechs need ready.
 date: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-01
 hero: collaborate
 service: @/audit-review/
 service_label: Independent AML review and FATF readiness
@@ -62,7 +62,7 @@ The 2020 follow-up also downgraded R.21 (tipping-off and confidentiality) from c
 
 ## The fifth round rates effectiveness on 11 immediate outcomes
 
-The FATF began its fifth round in 2024 under the 2022 Methodology, which was last amended in June 2026. The Methodology has two parts. Technical compliance checks whether the laws, regulations and other instruments required by the 40 Recommendations are in place. Effectiveness checks whether they work, across 11 immediate outcomes, with greater emphasis on a country's major risks and context.
+The FATF began its fifth round in 2024 under the 2022 Methodology, which the FATF shows as amended in October 2026. The Methodology has two parts. Technical compliance checks whether the laws, regulations and other instruments required by the 40 Recommendations are in place. Effectiveness checks whether they work, across 11 immediate outcomes, with greater emphasis on a country's major risks and context.
 
 Firms are not rated individually. The effectiveness ratings depend on what supervisors and other authorities can demonstrate, and for the private sector that comes down to records showing that:
 

@@ -3,7 +3,7 @@ title: Saudi Arabia Financial Regulators: Who Licenses What (2026)
 h1: Saudi Arabia's financial regulators: who <em>licenses</em> what (2026)
 description: Saudi Arabia financial regulators explained: SAMA licenses payments, lending and banks, the CMA securities, the IA insurance. No crypto licence exists.
 date: 2026-10-11
-updated: 2026-11-24
+updated: 2026-12-01
 hero: riyadh-aerial
 service: @/licensing/
 service_label: Licence selection and application support
@@ -48,7 +48,7 @@ The [Law of Payments and Payment Services](https://rulebook.sama.gov.sa/en/node/
 - Major Electronic Money Institution: above the micro limits, SAR 10m capital.
 - Payment initiation (SAR 1m) and account information (SAR 500,000) licences for open banking.
 
-Under the current [licensing guidelines](https://rulebook.sama.gov.sa/en/node/10951), applications go to SAMA by email, and SAMA decides within 90 calendar days of confirming a complete file. In-principle approval does not authorize activity; the applicant incorporates within 180 days and meets final conditions first. SAMA reported [33 licensed payment companies](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1161.aspx) on 22 July 2026. See our [payment institution](@/licensing/payment-institution-licence/) and [e-money](@/licensing/e-money-licence/) licence guides.
+Under the current [licensing guidelines](https://rulebook.sama.gov.sa/en/node/10951), applications go to SAMA by email, and SAMA decides within 90 calendar days of confirming a complete file. In-principle approval does not authorize activity; the applicant incorporates within 180 days and meets final conditions first. SAMA reported [34 licensed payment companies](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1176.aspx) on 23 November 2026, when it licensed SPL ANT Saudi. See our [payment institution](@/licensing/payment-institution-licence/) and [e-money](@/licensing/e-money-licence/) licence guides.
 
 SAMA released its Open Banking Framework for [account information](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-794.aspx) in November 2022 and for [payment initiation](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1036.aspx) in September 2024, then [began licensing](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1135.aspx) open banking fintechs on 26 March 2026. The licences announced in March, May and July 2026 were all for account information. See our [open banking licence guide](@/licensing/open-banking-licence/).
 
@@ -136,7 +136,7 @@ The Saudi Data & AI Authority (SDAIA, الهيئة السعودية للبيان
 
 The National Cybersecurity Authority (NCA, الهيئة الوطنية للأمن السيبراني) issues the [Essential Cybersecurity Controls](https://nca.gov.sa/en/regulatory-documents/controls-list/ecc/) (ECC-2:2024) and [Cloud Cybersecurity Controls](https://nca.gov.sa/en/regulatory-documents/controls-list/ccc/) (CCC-2:2024). The ECC binds government entities and operators of critical national infrastructure, and the CCC extends those controls to cloud providers and tenants. Most fintechs meet cyber duties through SAMA's Cyber Security Framework or CMA rules, but bank and government clients often ask for ECC alignment, and SAMA's digital-only bank guidelines require compliance with NCA rules.
 
-The Communications, Space & Technology Commission (CST, هيئة الاتصالات والفضاء والتقنية) registers cloud providers under the Cloud Computing Services Provisioning Regulations (fourth version, in force since 10 October 2023), in a Qualifying Category and Classes A, B and C under its [registration guide](https://www.cst.gov.sa/en/regulations-and-licenses/other-documents/Document-1552). Fintechs should buy from registered providers whose tier and data location fit their outsourcing approval. See our [cybersecurity compliance guide](@/cybersecurity-compliance-saudi-arabia/).
+The Communications, Space & Technology Commission (CST, هيئة الاتصالات والفضاء والتقنية) registers cloud providers under the Cloud Computing Services Provisioning Regulations (fourth version, in force since 10 October 2023), in a Qualifying Category and Classes A, B and C under its [registration guide](https://www.cst.gov.sa/en/regulations-and-licenses/regulations/Document-1551). Fintechs should buy from registered providers whose tier and data location fit their outsourcing approval. See our [cybersecurity compliance guide](@/cybersecurity-compliance-saudi-arabia/).
 
 ## AML: the Permanent Committee sets policy and SAFIU receives reports
 
@@ -145,7 +145,7 @@ The [Anti-Money Laundering Law](https://rulebook.sama.gov.sa/en/node/791) (Royal
 - The Permanent Committee for Combating Money Laundering (اللجنة الدائمة لمكافحة غسل الأموال) publishes the national risk assessment, guidance and mutual evaluation material on [aml.gov.sa](https://www.aml.gov.sa/en-us/Pages/default.aspx). Law-firm summaries say the 2026 amendment gives it a statutory role in setting national AML policy.
 - SAFIU, the General Directorate of Financial Intelligence under the Presidency of State Security, receives and analyses suspicious transaction reports, which SAMA requires in SAFIU's approved form.
 
-SAMA licensees follow SAMA's [AML/CTF Guide](https://rulebook.sama.gov.sa/en/guidance-anti-money-laundering-and-combating-terrorist-financing) and [Targeted Financial Sanctions Rules](https://rulebook.sama.gov.sa/en/rules-implementation-targeted-financial-sanctions) (December 2025). The CMA [rescinded its own AML rules](https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_2486.aspx) in 2018, so CMA firms apply the national law directly. Our [2026 AML amendments guide](@/insights/saudi-aml-law-2026-amendments/) covers the changes. Saudi Arabia is a [FATF member](https://www.fatf-gafi.org/en/countries/detail/Saudi-Arabia.html) whose last mutual evaluation was adopted in 2018; FATF's assessment calendar provisionally lists the next onsite visit for November or December 2026.
+SAMA licensees follow SAMA's [AML/CTF Guide](https://rulebook.sama.gov.sa/en/guidance-anti-money-laundering-and-combating-terrorist-financing) and [Targeted Financial Sanctions Rules](https://rulebook.sama.gov.sa/en/rules-implementation-targeted-financial-sanctions) (December 2025). The CMA [rescinded its own AML rules](https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_2486.aspx) in 2018, so CMA firms apply the national law directly. Our [2026 AML amendments guide](@/insights/saudi-aml-law-2026-amendments/) covers the changes. Saudi Arabia is a [FATF member](https://www.fatf-gafi.org/en/countries/detail/Saudi-Arabia.html) whose last mutual evaluation was adopted in 2018; FATF's assessment calendar lists the next onsite visit as possible in November 2026, with the plenary possible in June 2027.
 
 ## MISA, the Ministry of Commerce, ZATCA and HRSD handle set-up and operations
 
@@ -217,7 +217,7 @@ Before anything else, a founder needs to know which licence the model needs and 
 - [SAMA Rulebook: Law of Payments and Payment Services](https://rulebook.sama.gov.sa/en/node/1195)
 - [SAMA Rulebook: Implementing Regulations of the Law of Payments and Payment Services](https://rulebook.sama.gov.sa/en/implementing-regulations-payments-and-payment-services-law)
 - [SAMA Rulebook: Guidelines to Apply for Payment Service Providers License](https://rulebook.sama.gov.sa/en/node/10951)
-- [SAMA: 33 licensed payment companies (22 July 2026)](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1161.aspx)
+- [SAMA: SPL ANT Saudi licensed, 34 payment companies (23 November 2026)](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1176.aspx)
 - [SAMA: Open Banking Framework release (2 November 2022)](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-794.aspx)
 - [SAMA: Open Banking Framework payment initiation release (September 2024)](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1036.aspx)
 - [SAMA: SAMA commences open banking licensing (26 March 2026)](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1135.aspx)
@@ -273,8 +273,8 @@ Before anything else, a founder needs to know which licence the model needs and 
 - [NCA: Essential Cybersecurity Controls (ECC-2:2024)](https://nca.gov.sa/en/regulatory-documents/controls-list/ecc/)
 - [NCA: Cloud Cybersecurity Controls (CCC-2:2024)](https://nca.gov.sa/en/regulatory-documents/controls-list/ccc/)
 - [CST: Website](https://www.cst.gov.sa)
-- [CST: Cloud computing guide (Decision 506/1445)](https://www.cst.gov.sa/en/regulations-and-licenses/other-documents/Document-1551)
-- [CST: Cloud registration guide, Qualifying Category](https://www.cst.gov.sa/en/regulations-and-licenses/other-documents/Document-1552)
+- [CST: Guide for Cloud Computing Service Providers](https://www.cst.gov.sa/en/regulations-and-licenses/regulations/Document-1552)
+- [CST: Registration guide in the Qualifying Category for provision of cloud computing services](https://www.cst.gov.sa/en/regulations-and-licenses/regulations/Document-1551)
 - [Anti-Money Laundering Permanent Committee: Website](https://www.aml.gov.sa/en-us/Pages/default.aspx)
 - [Anti-Money Laundering Permanent Committee: Law on Combating Terrorism and its Financing](https://www.aml.gov.sa/en-us/RulesAndRegulations/Combating%20Terrorism%20and%20Financing%20of%20Terrorism%20Law.pdf)
 - [Umm Al-Qura: Royal Decree M/223 amending the Anti-Money Laundering Law](https://www.uqn.gov.sa/decisions-and-regulations/royal-decrees/4000749)

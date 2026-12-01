@@ -321,7 +321,7 @@ PAGES = [
         ]},
         {"type": "prose", "h2": "People: Saudization and senior roles", "body": [
             "BNPL companies start at 50% Saudi staff across all departments and levels and add 5% a year until they reach 75%. Non-Saudis in control functions need SAMA's non-objection. Separately, the Senior Positions Requirements reserve the Chief Compliance Officer and AML/CTF Director roles for Saudi nationals, and those appointments need SAMA's written non-objection. The English text of those requirements says it is not the latest version, so use the Arabic. An outsourced MLRO does not replace either role. See <a href=\"@/compliance-function/\">compliance function</a>.",
-            "SAMA continues to license BNPL companies. Its news releases announced new BNPL licences in April, May, July and August 2026. For counts by activity, see <a href=\"@/insights/sama-licensed-finance-companies-saudi-arabia/\">what SAMA's finance register shows</a>.",
+            "SAMA continues to license BNPL companies. Its news releases announced new BNPL licences in April, May, July and August 2026, and on 30 November 2026 it licensed Spark horizon for consumer microfinance and BNPL. For counts by activity, see <a href=\"@/insights/sama-licensed-finance-companies-saudi-arabia/\">what SAMA's finance register shows</a>.",
         ]},
         {"type": "faq", "h2": "Common questions", "items": [
             ("Is BNPL a payment licence or a finance licence?", "A finance licence. BNPL is a finance activity under the Finance Companies Control Law, with its own rules. A BNPL provider that also moves money for merchants should check whether that flow needs a <a href=\"@/licensing/payment-institution-licence/\">payment institution licence</a> as well."),
@@ -337,6 +337,7 @@ PAGES = [
         ("SAMA Rulebook: Implementing Regulation of the Finance Companies Control Law (as amended 2025)", "https://rulebook.sama.gov.sa/en/node/10698"),
         ("SAMA Rulebook: Finance sector circulars", "https://rulebook.sama.gov.sa/en/finance-sector-circulars"),
         ("SAMA news: BNPL licence, 16 April 2026", "https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1141.aspx"),
+        ("SAMA news: Spark horizon licensed for consumer microfinance and BNPL, 30 November 2026", "https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1178.aspx"),
         ("SAMA Rulebook: Requirements for Appointments to Senior Positions (Arabic, current version)", "https://rulebook.sama.gov.sa/ar/node/1997"),
     ],
     "related": ["finance-company-licence", "payment-institution-licence", "compliance-function"],
@@ -460,7 +461,7 @@ PAGES = [
             "SAMA's Rules for Engaging in Debt-Based Crowdfunding (1 December 2021) license platforms that let participants fund loans to businesses. The company must be a joint stock company with SAR 5 million of capital, and management must be permanent residents of Saudi Arabia. Saudization follows the same 50% rising to 75% path.",
             "Article 26 sets the limits. Platforms lend to business borrowers registered in Saudi Arabia only, with no consumer lending, up to SAR 7.5 million per MSME beneficiary subject to exceptions. Each participant can fund up to 25% of a deal and hold up to SAR 250,000 in total, unless they are eligible participants with net assets of SAR 3 million or more, or income of SAR 600,000 or more over two years. If the platform invests itself, it takes 5% to 25% of a deal, capped at 8 times its capital. Fundraising windows last 60 days and repayment periods up to 60 months. Equity crowdfunding is a CMA activity; see <a href=\"@/licensing/cma-licences/\">CMA licences</a>.",
         ]},
-        {"type": "callout", "title": "Recent changes: debt collection and supply chain finance", "body": "SAMA cancelled the licensing requirement for finance debt collection by circular 472039028 on 28 December 2025, so finance debt collection is no longer a SAMA-licensed activity. Supply chain finance is still at draft stage: SAMA opened public consultation on draft Rules for Engaging in Supply Chain Finance, covering SCF and SCF intermediation, on 26 August 2026 for 30 days. Until final rules are issued, capital, form and process for SCF are unknown."},
+        {"type": "callout", "title": "Recent changes: debt collection and supply chain finance", "body": "SAMA cancelled the licensing requirement for finance debt collection by circular 472039028 on 28 December 2025, so finance debt collection is no longer a SAMA-licensed activity. Supply chain finance is still at draft stage: SAMA opened public consultation on draft Rules for Engaging in Supply Chain Finance, covering SCF and SCF intermediation, on 26 August 2026 for 30 days; the consultation closed on 26 September 2026. The Arabic draft on <a href=\"https://istitlaa.scbc.gov.sa/ar/Finance/SAMA/RulesForEngaginginSupplyChainFinance/Pages/default.aspx\">Istitlaa</a> proposes SAR 30 million paid-up capital for an SCF company and SAR 2 million for an SCF intermediary. These are draft figures; until SAMA issues final rules, treat capital, form and process as unconfirmed."},
         {"type": "list", "h2": "Ongoing obligations", "items": [
             "Capital adequacy and liquidity under SAMA rules, plus credit-risk classification and provisioning",
             "Audit and risk and credit committees, and risk management, compliance and internal audit functions",
@@ -543,7 +544,7 @@ PAGES = [
             "The rules require at least 50% Saudi staff across the company at the start (Article 20). Managers must be permanent residents and pass SAMA's fit and proper test. The Requirements for Appointments to Senior Positions reserve the Chief Compliance Officer and AML/CTF Director roles for Saudi nationals across SAMA-supervised institutions; the English page is not the latest version, so check role coverage against the Arabic text. See <a href=\"@/compliance-function/\">compliance function</a>.",
         ]},
         {"type": "prose", "h2": "Who holds the licence", "body": [
-            "SAMA has been issuing aggregation licences steadily. Tamawal became the sixth licensed finance aggregation company in April 2025, and SAMA announced further aggregation licences in March, June and August 2026.",
+            "SAMA has been issuing aggregation licences steadily. Tamawal became the sixth licensed finance aggregation company in April 2025, and SAMA announced further aggregation licences in March, June and August 2026, and licensed NextFin Solutions on 30 November 2026.",
         ]},
         {"type": "callout", "title": "Debt collection is no longer a support licence", "body": "The December 2025 Rules of Licensing Finance Support Activities exclude finance debt collection. SAMA cancelled the licensing requirement for it by circular 472039028 on 28 December 2025."},
         {"type": "faq", "h2": "Common questions", "items": [
@@ -560,6 +561,7 @@ PAGES = [
         ("SAMA Rulebook: Instructions for Practicing Aggregation Activity", "https://rulebook.sama.gov.sa/en/instructions-practicing-aggregation-activity"),
         ("SAMA Rulebook: Finance Companies Control Law", "https://rulebook.sama.gov.sa/en/node/1023"),
         ("SAMA news: Tamawal licensed as sixth finance aggregation company, 28 April 2025", "https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1085.aspx"),
+        ("SAMA news: NextFin Solutions licensed for finance aggregation services, 30 November 2026", "https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1177.aspx"),
     ],
     "related": ["finance-company-licence", "bnpl-licence", "compliance-function"],
 },

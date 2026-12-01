@@ -74,7 +74,7 @@ Matching names across the two lists gives seven companies. The CMA does not link
 | InvestSky Holding Limited Financial Technology Company (social trading, 5 February 2024) | InvestSky Holding Limited for Financial Technology Company one person (Advising; has not commenced yet) |
 | Afaq Capital (stock ownership transfer, 12 November 2025) | Afaq Capital Company (Managing Investments, Arranging) |
 
-All three debt-instrument names now hold an Arranging licence, the activity the CMA named for debt crowdfunding in September 2025. In the CMA's words, permit holders "will continue operating until the expiry of their permits. Afterwards, they may apply for the appropriate license".
+All three debt-instrument names now hold an Arranging licence, the activity the CMA named for debt crowdfunding in September 2025. In the CMA's words, permit holders "will continue operating until the expiry of their permits. Afterwards, they may apply for the appropriate license". Our [debt crowdfunding comparison](@/insights/debt-crowdfunding-saudi-arabia-sama-vs-cma/) sets this CMA route against SAMA's lending licence.
 
 Several of these licences are marked not yet commenced, so a licence on the list does not mean the licensed business is running yet. Afaq Capital's permit dates from November 2025, and the lists do not show when its licence was granted. A licensed institution may hold a permit too: under section 3(D) of the Instructions, a firm that considers the permit the only appropriate framework for testing its product can apply, and the CMA may accept or reject the application.
 

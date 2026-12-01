@@ -308,7 +308,7 @@ PAGES = [
         ], "note": "Rules on the Offer of Securities and Continuing Obligations (OSCO), as amended by Board Resolution 1-94-2025, and the CMIR."},
         {"type": "prose", "h2": "CMA or SAMA: start with what the investor holds", "body": [
             "The CMA regime applies when investors buy securities: shares in an issuer, or debt instruments such as sukuk issued by a company or a special purpose entity. The platform introduces issuers and investors for that offering, which is the Arranging activity, and the offering relies on an OSCO exemption.",
-            "Debt-based crowdfunding licensed by SAMA is a lending activity under the Finance Companies Control Law, and the platform needs a <a href=\"@/licensing/finance-company-licence/\">finance company licence</a>. The two regimes have different capital, staffing and conduct rules, so the legal structure of the instrument has to be settled before you pick a regulator.",
+            "Debt-based crowdfunding licensed by SAMA is a lending activity under the Finance Companies Control Law, and the platform needs a <a href=\"@/licensing/finance-company-licence/\">finance company licence</a>. The two regimes have different capital, staffing and conduct rules, so the legal structure of the instrument has to be settled before you pick a regulator. Our <a href=\"@/insights/debt-crowdfunding-saudi-arabia-sama-vs-cma/\">SAMA vs CMA debt crowdfunding comparison</a> sets the two side by side with register data.",
         ]},
         {"type": "list", "h2": "Equity crowdfunding conditions (OSCO Art (a)(10))", "items": [
             "Only new shares may be offered.",
