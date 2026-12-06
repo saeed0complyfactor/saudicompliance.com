@@ -3,7 +3,7 @@ title: Licence or Sandbox? How Saudi Fintechs Pick a SAMA Route
 h1: Direct licence or <em>sandbox</em>? How founders choose a SAMA route
 description: SAMA's sandbox only takes models no licence covers. If a payments or finance licence fits, apply directly. We also map SAMA's 14 permitted fintechs.
 date: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-06
 hero: papers-review
 service: @/licensing/sama-regulatory-sandbox/
 service_label: SAMA sandbox and licensing support
@@ -72,7 +72,7 @@ The direct licences run on decision periods written into the regulations.
 | Direct licence step | SAMA's stated period | Source |
 |---|---|---|
 | Payments: answer SAMA's information requests | 30 calendar days from the request | Payments IR Art 11(2) |
-| Payments: SAMA's decision | 90 calendar days from SAMA's notice that the file is complete; SAMA notifies a new timeline if it runs late | Payments IR Art 11(4) and (5) |
+| Payments: SAMA's decision | 90 calendar days from SAMA's notice that the file is complete (the Arabic counts from notice that receipt of the application is accepted); SAMA notifies a new timeline if it runs late | Payments IR Art 11(4) and (5) |
 | Payments: incorporate | 180 days from in-principle approval | Payments IR Art 14(3) |
 | Payments: meet the outstanding conditions | Up to one year from in-principle approval, extendable by up to 180 calendar days | Payments IR Art 15(1) |
 | Finance company: answer information requests | 30 working days | FCCL IR Art 14(1) |
@@ -126,6 +126,7 @@ We follow the Arabic text of the SAMA Rulebook where it differs from the English
 - Advice before applying. The Arabic FAQ speaks to firms unsure whether SAMA, the CMA or no regulator covers their service. The English asks only which body gives consultation.
 - Applying again. The Arabic FAQ accepts a new application only where no rules or instructions have been issued for the product (بشرط عدم صدور قواعد تنظيمية أو تعليمات لها). The English sets no such condition.
 - Customer safeguards. The English examples include penetration simulations. The Arabic list leaves them out.
+- Payments decision clock. Article 11(4) of the English Payments IR runs SAMA's 90 days from its notice that the application is complete. The Arabic runs them from its notice accepting receipt of the application (من تاريخ إشعاره بقبول استلام الطلب).
 - When the rules come. The English lifecycle page says SAMA "will have issued" regulations on successful testing. The Arabic says SAMA works on issuing or amending them during the testing stage, and adds the option of amending a current licence.
 
 ## Status and next milestone
