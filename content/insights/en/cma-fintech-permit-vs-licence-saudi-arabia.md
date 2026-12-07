@@ -28,6 +28,8 @@ The CMA has also closed the Lab to some models. Its FinTech Lab FAQ says the Lab
 | Fund distribution platforms | Both routes exist: the CMA Glossary covers platforms set up by licensed financial market institutions and platforms holding a FinTech permit | Ask the CMA which licence your model needs |
 | Social trading, AI in advisory, stock ownership transfer | On the live Lab list; we found no CMA statement moving these models into a licence | Ask the CMA which route applies |
 
+Fund distribution platforms on either route should also follow the CMA's draft fund disclosure amendments, still a draft, which would add new fields to fund documents; see our guide to the [CMA fund disclosure draft](@/insights/cma-investment-funds-disclosure-draft-saudi-arabia/).
+
 A product aimed only at professional investors is not exempt. The FAQ says a securities-business fintech product needs a permit "regardless of the target customers".
 
 ## What the two registers show

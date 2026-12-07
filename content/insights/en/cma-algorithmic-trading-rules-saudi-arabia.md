@@ -94,6 +94,8 @@ The circular is addressed to all CMIs. Item 3 of the Article 54 list covers algo
 
 Because the ratio is measured per registered trader and the definition covers trading for both the Exchange member and its clients, client algorithmic flow that runs through your systems may count toward a trader's ratio on our reading. Confirm how your order routing maps to registered traders with the Exchange before you rely on any allocation.
 
+The ratio sits beside the market manipulation rules. Article 2(c) of the Market Conduct Regulations applies the manipulation ban to orders generated automatically, and the CMA rewrote the list of manipulative order patterns in Article 3(b) with effect from 4 December 2026; see our guide to the [amended Market Conduct Regulations](@/insights/cma-market-conduct-regulations-saudi-arabia/).
+
 A CMI licensed only for advising, arranging or managing investments still has the general Article 54 duty. The circular does not exempt any licence type from the four algorithmic items. On our reading they matter most where the firm develops or runs algorithmic trading strategies, whether the orders pass through its own systems or a broker's.
 
 ## Steps to take before 31 December 2026
