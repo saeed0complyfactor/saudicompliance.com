@@ -3,7 +3,7 @@ title: E-Money vs Payment Institution Licence in Saudi Arabia
 h1: E-money or payment institution: <em>which licence</em> does your wallet need?
 description: A Saudi wallet needs an e-money licence if users keep a balance to spend with others; a payment institution licence covers money you only move.
 date: 2026-11-19
-updated: 2026-11-21
+updated: 2026-12-08
 hero: glass-tower
 service: @/licensing/e-money-licence/
 service_label: E-money licence support
@@ -92,19 +92,19 @@ Article 70 requires every payment service provider to have a policy setting risk
 
 Distribution also differs. Both licence types may appoint agents with SAMA's non-objection (Article 24), but only an EMI may use e-money distributors, who sell or redeem e-money without providing any payment service. Appointing one needs a business plan sent to SAMA 30 calendar days before the distributor starts and a notice within 10 calendar days of signing (Article 25).
 
-## SAMA's register: 15 EMIs and 18 PIs
+## SAMA's register: 16 EMIs and 18 PIs
 
-SAMA's public list of licensed payments companies showed 33 non-bank licensees when we read it on 19 November 2026.
+SAMA's public list of licensed payments companies showed 34 non-bank licensees when we read it on 8 December 2026, up from 33 on 19 November 2026.
 
 | Label on SAMA's register | Number of firms |
 |---|---|
-| Electronic Money Institution (EMI) | 15 |
+| Electronic Money Institution (EMI) | 16 |
 | Payment Institution (PI) | 18 |
-| Total | 33 |
+| Total | 34 |
 
-Source: SAMA, Licensed Entities: Payments (non-banks), read 19 November 2026.
+Source: SAMA, Licensed Entities: Payments (non-banks), read 8 December 2026.
 
-The total matches SAMA's own statement of 22 July 2026, when it licensed Malaa Company for Information Technology for payment account information services and said there were "now 33 licensed companies offering payment services in Saudi Arabia". Read the split with three limits in mind. The register shows licence expiry dates, not grant dates. It does not say whether each firm is Micro or Major. And the PI label also covers open banking licensees: Malaa appears on the register as a PI.
+The total matches SAMA's own statement of 23 November 2026, when it licensed SPL ANT Saudi for e-wallet services and said there were "now (34) licensed companies offering payment services in Saudi Arabia". Read the split with three limits in mind. The register shows licence expiry dates, not grant dates. It does not say whether each firm is Micro or Major. And the PI label also covers open banking licensees: Malaa Company for Information Technology, licensed on 22 July 2026 for payment account information services, appears on the register as a PI. For the full list of 34 firms, the licences SAMA has announced since 2024 and the renewal dates, see our analysis of [licensed payment companies in Saudi Arabia](@/insights/sama-licensed-payment-companies-saudi-arabia/).
 
 ## Deciding in practice: steps for founders and compliance teams
 
@@ -129,3 +129,4 @@ As of 19 November 2026, the Implementing Regulations of the Law of Payments and 
 - [SAMA Rulebook: اللائحة التنفيذية لنظام المدفوعات وخدماتها (Arabic)](https://rulebook.sama.gov.sa/ar/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%AF%D9%81%D9%88%D8%B9%D8%A7%D8%AA-%D9%88%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%87%D8%A7)
 - [SAMA: Licensed Entities, Payments](https://www.sama.gov.sa/en-US/Supervision/LicenseEntities/Pages/Licensed_Payment_Service_Providers_companies.aspx)
 - [SAMA: SAMA Licenses Malaa Company for Information Technology to Provide Open Banking Services (22 July 2026)](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1161.aspx)
+- [SAMA: SAMA Licenses SPL ANT Saudi Company to Provide Payment Services (23 November 2026)](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1176.aspx)
