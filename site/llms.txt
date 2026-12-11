@@ -32,6 +32,7 @@ Regulatory compliance advisory in Riyadh for fintechs: incorporation, SAMA and C
 - [Money exchange licence](https://saudicompliance.com/en/licensing/money-exchange-licence/): SAMA money exchange licence request: SAR 2m capital for currency dealing, SAR 7m with cash import and export, fees, and no new money-transfer licences.
 
 ## Guides
+- [NCA ECC-2:2024: Who It Binds and What Changed for Fintechs](https://saudicompliance.com/en/insights/nca-essential-cybersecurity-controls-saudi-arabia/): ECC-2:2024 binds government bodies, their affiliates and private owners, operators or hosts of CNI. What changed from 2018 and what it means for fintechs.
 - [Licensed Payment Companies in Saudi Arabia: SAMA's Register](https://saudicompliance.com/en/insights/sama-licensed-payment-companies-saudi-arabia/): SAMA's register lists 34 payment companies on 8 Dec 2026: 16 EMIs and 18 PIs. Who SAMA has announced since 2024, what expires in 2028 and the renewal rule.
 - [CMA Market Conduct Regulations: Article 3(b) Amended](https://saudicompliance.com/en/insights/cma-market-conduct-regulations-saudi-arabia/): CMA Market Conduct Regulations Article 3(b) amended, in force 4 Dec 2026: wash and matched-order items left to CML Art 49; purpose test in each item.
 - [Saudi CMA Fund Disclosure Draft: What Managers Should Do](https://saudicompliance.com/en/insights/cma-investment-funds-disclosure-draft-saudi-arabia/): The Saudi CMA's draft would cut the traded fund and REIT event trigger from 10% to 5% of net assets and make public funds publish on the Saudi Exchange.

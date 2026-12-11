@@ -3,7 +3,7 @@ title: Applying for a SAMA Open Banking Licence: File and Pitfalls
 h1: Applying for a SAMA <em>open banking</em> licence
 description: Applying for a SAMA open banking licence: SAR 500,000 (AIS) or SAR 1m (PIS) capital, the Appendix A file, and what SAMA's published texts leave open.
 date: 2026-10-11
-updated: 2026-10-11
+updated: 2026-12-11
 hero: glass-tower
 service: @/licensing/open-banking-licence/
 service_label: Open banking licence support
@@ -67,7 +67,7 @@ SDAIA put draft amendments to the PDPL Implementing Regulations out for comment 
 
 Article 34 requires compliance with SAMA's Cyber Security Framework, whose scope covers payments and the sandbox. Article 33 brings in the Business Continuity Management Framework, and Article 35 SAMA's data and technology governance rules.
 
-The NCA's Essential Cybersecurity Controls (ECC-2:2024) are mandatory for government entities and private operators of critical national infrastructure, which leaves most private fintechs outside their direct scope. Secondary sources report that bank and government clients map procurement checks to them, and cloud-hosted providers should look at the Cloud Cybersecurity Controls (CCC-2:2024). See [cybersecurity compliance in Saudi Arabia](@/cybersecurity-compliance-saudi-arabia/).
+The NCA's Essential Cybersecurity Controls (ECC-2:2024) are mandatory for government agencies and their affiliated companies and for private entities that own, operate or host critical national infrastructure; a private fintech outside that group is not bound by the ECC's own scope. Our [guide to who ECC-2:2024 binds](@/insights/nca-essential-cybersecurity-controls-saudi-arabia/) sets out the scope clause and the 2024 changes. Secondary sources report that bank and government clients map procurement checks to them, and cloud-hosted providers should look at the Cloud Cybersecurity Controls (CCC-2:2024). See [cybersecurity compliance in Saudi Arabia](@/cybersecurity-compliance-saudi-arabia/).
 
 ## The sandbox route now that licensing is open
 
