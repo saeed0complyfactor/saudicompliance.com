@@ -1,5 +1,5 @@
 ---
-title: Real Estate Tokenization in Saudi Arabia: 2026 Status Guide
+title: Real Estate Tokenization in Saudi Arabia: The REGA Sandbox
 h1: Real estate tokenization in Saudi Arabia: what is <em>live</em> and what is <em>still pending</em>
 description: Real estate tokenization in Saudi Arabia in October 2026: REGA runs a sandbox, pilots are complete and no national tokenization law is confirmed.
 date: 2026-10-11

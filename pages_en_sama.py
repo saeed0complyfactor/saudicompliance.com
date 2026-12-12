@@ -103,7 +103,7 @@ PAGES = [
     "slug": "licensing/payment-institution-licence",
     "stage": 1,
     "hero": "signing",
-    "title": "SAMA Payment Licence (PSP): Micro and Major PI Requirements 2026",
+    "title": "SAMA PSP Payment Licence: Micro and Major PI Requirements",
     "description": "A SAMA payment service provider (PSP) licence: a Micro PI needs SAR 1m capital, a Major PI SAR 3m. Fees, legal form, safeguarding and the 90-day decision.",
     "h1": "SAMA payment institution <em>licence</em>",
     "lede": "Payment services in Saudi Arabia need a SAMA licence under the Law of Payments and Payment Services and its Implementing Regulations of June 2023. Payment institutions come in two sizes: a Micro PI needs SAR 1 million of capital and stays under SAR 10 million of average monthly payment value; a Major PI needs SAR 3 million and has no volume ceiling. SAMA's Rulebook calls these Payment Service Provider (PSP) licences, and the four main categories are two for payment institutions and two for e-money institutions; open banking has its own licence types.",
