@@ -3,7 +3,7 @@ title: Saudi AML Law Amendments 2026: What Changed and What to Do
 h1: Saudi AML law amendments 2026: what <em>changed</em> and what to <em>update</em>
 description: Saudi AML law amendments 2026: Royal Decree M/223 changed the AML Law in April and revised rules were published in June. What firms should update now.
 date: 2026-10-11
-updated: 2026-10-30
+updated: 2026-12-13
 hero: papers-review
 service: @/compliance-function/
 service_label: AML programme build and MLRO support
@@ -79,6 +79,8 @@ AML and KYC duties for a CMA firm now sit in four places:
 - the CMA's Investment Accounts Instructions, which cover KYC and account opening;
 - the Capital Market Institutions Regulations, which make the MLRO and the Compliance Officer registrable functions that must be filled at all times;
 - for FinTech Lab permit holders, the requirement to comply with the AML and CTF Laws before starting business.
+
+CMA circulars add specific instructions on top of these. Circular 2613974 of 6 December 2026, for example, tells capital market institutions and permitted fintech companies how to handle third-party deposits and suspicious transactions; see our [guide to the CMA suspicious transactions circular](@/insights/cma-suspicious-transactions-circular-saudi-arabia/).
 
 The aml.gov.sa website still hosts the 2017 English text of the CMA's AML/CTF Rules with no rescission notice, so do not build a 2026 programme on it.
 
