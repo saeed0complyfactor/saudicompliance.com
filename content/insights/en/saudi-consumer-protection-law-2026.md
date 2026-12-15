@@ -3,16 +3,15 @@ title: Saudi Consumer Protection Law 2026: What Fintechs Must Do
 h1: Saudi Consumer Protection Law 2026: <em>what fintechs</em> must change
 description: Saudi Consumer Protection Law: published 27 Nov 2026, applies 26 May 2027 by our count. Void terms, surcharge bans, fines up to SAR 8 million.
 date: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 hero: signing-desk
 service: @/ongoing-compliance/
 service_label: Ongoing compliance support
 tags: Consumer protection, Regulatory change
-draft: true
 ---
-Saudi Arabia's new Consumer Protection Law (نظام حماية المستهلك) was published in the Umm Al-Qura gazette on 27 November 2026 and applies 180 days after publication, which by our count is 26 May 2027. Businesses then have up to one year to adjust, except for provisions the competent authority names before the start date. The law repeals the E-Commerce Law and the Anti-Commercial Fraud Law, makes a list of contract terms void and bans charging consumers for using a particular payment method. Administrative fines go up to SAR 100,000; for listed offences, such as ignoring a committee decision or repeat violations, the penalty is up to two years in prison, a fine of up to SAR 8 million, or both. Financial services contracts are excluded from the law's distance-contract rules only, so a fintech that deals with consumers should review its terms, fees and marketing now.
+Saudi Arabia's new Consumer Protection Law (نظام حماية المستهلك) was published in the Umm Al-Qura gazette on 27 November 2026 and applies 180 days after publication, which by our count is 26 May 2027. Businesses then have up to one year to adjust, except for provisions the competent authority names before the start date. The law repeals the E-Commerce Law and the Anti-Commercial Fraud Law, makes a list of contract terms void and bans charging consumers for using a particular payment method. Administrative fines go up to SAR 100,000; for listed offences, such as ignoring a committee decision or some repeat violations, the penalty is up to two years in prison, a fine of up to SAR 8 million, or both. Financial services contracts are excluded from the law's distance-contract rules only, so a fintech that deals with consumers should review its terms, fees and marketing now.
 
-This guide reads the Arabic text published on uqn.gov.sa, which is the official version. Article numbers below refer to that text, and sub-paragraph letters follow the Arabic order (أ = a, ب = b, and so on, so س = o). As of 14 December 2026 the implementing regulation had not been published in Umm Al-Qura.
+This guide reads the Arabic text published on uqn.gov.sa, which is the official version. Article numbers below refer to that text, and sub-paragraph letters follow the Arabic order (أ = a, ب = b, and so on, so س = o). As of 15 December 2026 the implementing regulation had not been published in Umm Al-Qura.
 
 ## Status and key dates
 
@@ -22,7 +21,7 @@ This guide reads the Arabic text published on uqn.gov.sa, which is the official 
 | Status | Published in Umm Al-Qura on 27 November 2026 (17/6/1448H) | Umm Al-Qura |
 | In force from | 180 days after publication (Article 76(2)); 26 May 2027 by our count | Law text |
 | Adjustment period | Businesses have up to one year from entry into force to comply; before entry into force, the competent authority will say which provisions apply during that year | Royal Decree, item 2 |
-| Implementing regulation | Due within 180 days of publication and applies from the law's start date (Article 74); not published in Umm Al-Qura as of 14 December 2026 | Law text |
+| Implementing regulation | Due within 180 days of publication and applies from the law's start date (Article 74); not published in Umm Al-Qura as of 15 December 2026 | Law text |
 | Competent authority | The Ministry of Commerce, until a pending study on which body should be the competent authority is decided | Council of Ministers Decision 455, item 3 |
 | Laws repealed | Commercial Data Law (M/15, 1423H), Anti-Commercial Fraud Law (M/19, 1429H), E-Commerce Law (M/126, 1440H), Article 2 of the Commercial Agencies Law, and any conflicting provision (Article 76(1)) | Law text |
 
@@ -37,15 +36,15 @@ The law covers any dealing between a consumer and an "economic operator" (الم
 - the contract is offered or accepted in Saudi Arabia;
 - the commercial practice takes place in Saudi Arabia.
 
-A foreign app that markets to Saudi users falls under the KSA Consumer Protection Law through Article 3(1)(b), even with no Saudi entity. A distance contract with a consumer resident in the Kingdom is treated as made at the consumer's place of residence (Article 3(2)).
+A foreign app that markets to Saudi users falls within the law's scope under Article 3(1)(b), even with no Saudi entity. A distance contract with a consumer resident in the Kingdom is treated as made at the consumer's place of residence (Article 3(2)).
 
-The consumer's rights listed in Article 4 include privacy and the protection of personal data (Article 4(e)), which sits alongside the PDPL. Two definitions matter for fintechs. A "consumer" can be a natural or a legal person, as long as it acquires the product or service outside its trade, craft or profession; someone buying to run a business or to resell is not a consumer (Article 1). A "service" is any benefit or activity performed for a consumer, paid or free (Article 1), so free [wallets](@/licensing/e-money-licence/) and free tiers are covered.
+The consumer's rights listed in Article 4 include privacy and the protection of personal data (Article 4(e)), which sits alongside the PDPL. Two definitions matter for fintechs. A "consumer" can be a natural or a legal person, as long as it acquires the product or service outside its trade, craft or profession; someone buying to run a business or to resell is not a consumer (Article 1). A "service" is any benefit or activity performed for a consumer, paid or free (Article 1), so free [e-money wallets](@/licensing/e-money-licence/) and free tiers are covered.
 
 ## Where financial services sit
 
 The text mentions financial services once. Article 35(3)(b) says the distance-contract provisions of Chapter 2 of Part 5 do not apply to "contracts for the provision of financial services" (عقود تقديم الخدمات المالية). That chapter holds the seven-day right to cancel a distance or off-premises contract without giving reasons (Article 37) and the pre-contract and confirmation steps for distance sales (Articles 40 and 41).
 
-The exclusion covers distance contracts only. A financial services contract concluded off-premises (Article 36), for example by a field agent or at the consumer's workplace without the consumer asking, is not excluded on the text, so the seven-day right and the Article 40 information duty may still apply to it.
+The exclusion covers distance contracts only. A financial services contract concluded off-premises (Article 36), for example by a field agent or at the consumer's workplace without the consumer asking, is not excluded on the text, so the seven-day right and the Article 40 information duty may still apply to it. For services, the seven days run from the date of the contract (Article 37(1)). The right does not cover a service contract already fully performed, and the business may start performing such a contract only after the consumer's express consent and a written notice that the right ends once performance is complete (Article 38(a)).
 
 The carve-out stops there. Article 27(1) applies Part 5 to "all contracts concluded between the consumer and the economic operator, including electronic contracts", so the general rules in Chapter 1 reach financial services contracts. The parts on consumer information, unfair and misleading practices, advertising, warranty and enforcement contain no financial services exclusion.
 
@@ -87,7 +86,7 @@ Article 31 makes an unfair term void and keeps the rest of the contract alive wh
 7. Choosing the law of another country for disputes arising from a consumer contract in the Kingdom.
 8. Requiring arbitration, unless both sides agree to it after the dispute arises.
 
-Two interpretation rules apply on top. Any doubt about a term is read in the consumer's favour, and where a contract exists in Arabic and another language and the versions differ, the version that gives the consumer more protection prevails (Article 34). That is a different rule from the usual assumption that the Arabic text always wins, so check both language versions line by line.
+Two interpretation rules apply on top. Any doubt about a term is read in the consumer's favour, and where a contract exists in Arabic and another language and the versions differ, the version that gives the consumer more protection prevails (Article 34). So check both language versions line by line.
 
 If a contract renews automatically, the business must tell the consumer, who may refuse the renewal (Article 30). That reaches subscription tiers and premium plans.
 
@@ -126,7 +125,7 @@ Article 5(2) requires businesses to take special care of consumers who are more 
 | Corrective measures (serious harm) | Where serious harm is likely, the committee can suspend the service, the contract or its terms, block the website, or order a prohibited practice stopped or an advert withdrawn within 24 hours | 69(2) |
 | Administrative penalties | Warning, ban on the service, fine of up to SAR 100,000, blocking the website, suspension of the activity for up to 90 days | 70(1) |
 | Court challenge | Within 60 days of notice; the decision may be published at the violator's cost | 70(2), 70(3) |
-| Criminal penalties | Up to two years in prison and a fine of up to SAR 8 million, or either, for breaching orders or decisions, repeat violations, or where harm or gain exceeds the maximum administrative fine | 72(1) |
+| Criminal penalties | Up to two years in prison and a fine of up to SAR 8 million, or either, for breaching court orders or committee decisions, repeat violations (other than the violations the regulation designates for immediate penalties under Article 57(1), on repeat criteria the regulation will set), or where harm or gain exceeds the maximum administrative fine | 72(1) |
 
 Criminal liability extends to managers of a company who took part in the offence by act or omission, and the Public Prosecution investigates and prosecutes (Article 72). Other businesses, any interested party, consumer associations, chambers of commerce and business associations can also go to court to stop or prevent a prohibited practice (Article 59), and the competent authority, relevant bodies and consumer associations can bring collective damages claims (Article 65).
 

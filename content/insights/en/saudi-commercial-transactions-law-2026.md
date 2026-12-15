@@ -59,7 +59,7 @@ Article 4 lets parties to a commercial act agree their own terms, unless the ter
 1. commercial custom and usage, with custom specific to a region or an activity taking priority over general custom;
 2. the Civil Transactions Law.
 
-Article 2 matters for customer-facing fintechs. The law applies to an act that is commercial for one party and not for the other, which on our reading covers most consumer contracts with a fintech. By exception, Article 2(2) allows the parties to agree that the law does not apply to such an act. Whether to use that option in retail terms is a decision to take with counsel, alongside any consumer rules your regulator applies.
+Article 2 matters for customer-facing fintechs. The law applies to an act that is commercial for one party and not for the other, which on our reading covers most consumer contracts with a fintech. By exception, Article 2(2) allows the parties to agree that the law does not apply to such an act. Whether to use that option in retail terms is a decision to take with counsel, alongside any consumer rules your regulator applies and the new [Consumer Protection Law](@/insights/saudi-consumer-protection-law-2026/), published on 27 November 2026, which makes a list of consumer contract terms void.
 
 Other default rules in Part 5 that will affect fintech contracts:
 
