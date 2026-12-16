@@ -112,7 +112,7 @@ Emerging technologies and automated decisions are already in today's list. The d
 
 ## A proposed 20-business-day deadline to answer SDAIA (Art. 36 Repeated)
 
-A new Article 36 (Repeated) would give every entity subject to the Law 20 business days from receipt to answer SDAIA's requests about applying the Law and its Regulations. An entity that cannot meet the deadline would have to ask for more time with justification, and SDAIA would decide at its discretion. The same deadline would apply to a respondent in a complaint under the amended Article 37, which would also let SDAIA disclose complaint information, limited to the minimum needed for the purpose.
+A new Article 36 (Repeated) would give every entity subject to the Law 20 business days from receipt to answer SDAIA's requests about applying the Law and its Regulations. An entity that cannot meet the deadline would have to ask for more time with justification, and SDAIA would decide at its discretion. The same deadline would apply to a respondent in a complaint under the amended Article 37, which would also let SDAIA disclose complaint information, limited to the minimum needed for the purpose. If SDAIA brings a violation case before a committee, a shorter clock applies: our guide to [how a PDPL violation case runs](@/insights/pdpl-violation-committees-saudi-arabia/) sets out the 5-day reply window and the later stages.
 
 Article 35, which asked SDAIA to license bodies issuing accreditation certificates to controllers and processors, would be deleted. Article 36 would point audits and inspections to SDAIA's rules on licensing accreditation certificates and on auditing and inspecting processing activities.
 

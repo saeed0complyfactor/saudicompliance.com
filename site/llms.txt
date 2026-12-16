@@ -32,6 +32,7 @@ Regulatory compliance advisory in Riyadh for fintechs: incorporation, SAMA and C
 - [Money exchange licence](https://saudicompliance.com/en/licensing/money-exchange-licence/): SAMA money exchange licence request: SAR 2m capital for currency dealing, SAR 7m with cash import and export, fees, and no new money-transfer licences.
 
 ## Guides
+- [PDPL Violation Committees: How an SDAIA Case Runs in 2026](https://saudicompliance.com/en/insights/pdpl-violation-committees-saudi-arabia/): How a PDPL violation case runs before SDAIA's committees: SDAIA files, 5 days to reply, a 30-day decision, fines up to SAR 5m, 60 days to challenge.
 - [Saudi Consumer Protection Law 2026: What Fintechs Must Do](https://saudicompliance.com/en/insights/saudi-consumer-protection-law-2026/): Saudi Consumer Protection Law: published 27 Nov 2026, applies 26 May 2027 by our count. Void terms, surcharge bans, fines up to SAR 8 million.
 - [CMA Suspicious Transactions Circular: Third-Party Deposits](https://saudicompliance.com/en/insights/cma-suspicious-transactions-circular-saudi-arabia/): CMA suspicious transactions circular 2613974 (6 Dec 2026) tells CMIs and permitted fintechs to vet third-party deposits, apply EDD and report suspicion.
 - [NCA ECC-2:2024: Who It Binds and What Changed for Fintechs](https://saudicompliance.com/en/insights/nca-essential-cybersecurity-controls-saudi-arabia/): ECC-2:2024 binds government bodies, their affiliates and private owners, operators or hosts of CNI. What changed from 2018 and what it means for fintechs.
