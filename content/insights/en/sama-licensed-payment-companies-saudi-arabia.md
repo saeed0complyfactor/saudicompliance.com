@@ -3,7 +3,7 @@ title: Licensed Payment Companies in Saudi Arabia: SAMA's Register
 h1: Who holds a SAMA payment licence in Saudi Arabia, and whose licence <em>runs out first</em>
 description: SAMA's register lists 34 payment companies on 8 Dec 2026: 16 EMIs and 18 PIs. Who SAMA has announced since 2024, what expires in 2028 and the renewal rule.
 date: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-17
 hero: papers-review
 service: @/licensing/payment-institution-licence/
 service_label: Payment institution licence support
@@ -154,7 +154,7 @@ For help with a new licence, an amendment or a renewal file, Saudi Compliance su
 
 ## Data current to 8 December 2026
 
-The register counts and expiry dates are SAMA's published data as read on 8 December 2026. The Implementing Regulations (No. 000044093096 of 13 June 2023) are marked in force on the SAMA Rulebook, and we know of no announced amendment. The next data point is SAMA's next payment licence announcement, which usually states a new total. We will compare future register snapshots with this one and update the tables when they change.
+The register counts and expiry dates are SAMA's published data as read on 8 December 2026. The Implementing Regulations (No. 000044093096 of 13 June 2023) are marked in force on the SAMA Rulebook, and we know of no announced amendment. The next data point is SAMA's next payment licence announcement, which usually states a new total. We will compare future register snapshots with this one and update the tables when they change. On 17 December 2026 the Payments list still held 34 entries; our [review of SAMA's licensed entities register](@/insights/sama-licensed-entities-register-saudi-arabia/) tracks all five of SAMA's licence lists.
 
 ## Sources
 
