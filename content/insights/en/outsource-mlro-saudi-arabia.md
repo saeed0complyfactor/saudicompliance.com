@@ -3,7 +3,7 @@ title: Outsourced MLRO in Saudi Arabia: What SAMA and CMA Allow
 h1: Can you <em>outsource</em> your MLRO in Saudi Arabia?
 description: Outsourced MLRO in Saudi Arabia: SAMA firms need a Saudi-national Director of AML/CTF; some CMA firms may delegate the MLRO. What you can buy in instead.
 date: 2026-10-11
-updated: 2026-10-11
+updated: 2026-12-18
 hero: collaborate
 service: @/compliance-function/
 service_label: MLRO and compliance officer recruitment and support
@@ -27,9 +27,9 @@ An outsourced MLRO service cannot replace a SAMA licensee's Saudi-national Chief
 | Interim cover | Interim appointments longer than 20 business days need non-objection and last up to 6 months, renewable once | Art. 9 |
 | Succession | The firm needs a replacement and succession policy | Art. 5 |
 
-The English rulebook page states that it is not the latest version of these requirements, and the Arabic text prevails. Check article numbers against the Arabic page before you quote them in a policy.
+The English rulebook page states that it is not the latest version of these requirements, and the Arabic text prevails. Check article numbers against the Arabic page before you quote them in a policy. For the request itself (the 13 documents, the fit and proper form and the 20-business-day filing rule), see our guide to [the SAMA non-objection file for a CCO and Director of AML/CTF](@/insights/sama-non-objection-compliance-officer-saudi-arabia/).
 
-Put together, these rules leave no practical route to buy the post itself as a service. A non-Saudi officer fails Article 4. A Saudi individual supplied by a vendor still needs SAMA's non-objection as a named person, requested through the eSAMA portal, before acting, and the vendor arrangement would itself be an outsourcing arrangement. Under Article 27 of the Payments Implementing Regulations, a payment company needs SAMA's non-objection for material outsourcing and remains liable for the outsourced work. Finance companies have an outsourcing chapter in their amended Implementing Regulation, which also lists the compliance officer within Senior Management, appointed with SAMA non-objection.
+Put together, these rules leave no practical route to buy the post itself as a service. A non-Saudi officer fails Article 4. A Saudi individual supplied by a vendor still needs SAMA's non-objection as a named person, requested through the channel SAMA sets (the Requirements list a sector email address, and SAMA's eSAMA portal has listed these requests since January 2025), before acting, and the vendor arrangement would itself be an outsourcing arrangement. Under Article 27 of the Payments Implementing Regulations, a payment company needs SAMA's non-objection for material outsourcing and remains liable for the outsourced work. Finance companies have an outsourcing chapter in their amended Implementing Regulation, which also lists the compliance officer within Senior Management, appointed with SAMA non-objection.
 
 If you are applying for a [payment institution licence](@/licensing/payment-institution-licence/), plan for these appointments from the first draft of the business plan.
 
@@ -103,7 +103,7 @@ The MLRO hire is on the critical path, because SAMA wants fit and proper forms f
 |---|---|---|
 | Before filing | Shortlist Saudi candidates for both posts; prepare fit and proper forms, the draft AML/CTF policy and a Saudization plan | Choose in-house or Article 20(e) delegation; confirm the candidate's CME exams and residency |
 | Regulator review | PSPs: decision within 90 calendar days of the completeness notice, unless SAMA sets a revised timeline. Finance companies: initial decision within 60 working days | The CMA may ask for more information within 30 days; portal services run 0 to 60 business days |
-| Appointment | Non-objection through eSAMA; no acting before it; notify SAMA within 5 days of the start | The MLRO is registered before the function is performed and kept registered at all times |
+| Appointment | Non-objection by email or eSAMA, as SAMA directs; no acting before it; notify SAMA within 5 business days of the start | The MLRO is registered before the function is performed and kept registered at all times |
 
 In practice, work through it in this order:
 
@@ -136,7 +136,7 @@ Be wary of a provider that:
 
 ### After appointment
 
-- Notify SAMA within 5 days of a start or departure.
+- Notify SAMA within 5 business days of a start or departure.
 - Keep the CMA registration current at all times.
 - Test the programme independently, and have the board review and minute the AML officer's report on a set cycle.
 
