@@ -9,7 +9,7 @@ PAGES = [
     "slug": "licensing/cma-licences",
     "stage": 1,
     "hero": "tower-bw",
-    "title": "CMA Licence in Saudi Arabia (2026): How to Get One, Capital, Fees",
+    "title": "CMA Licence in Saudi Arabia (2026): Capital, Fees and Steps",
     "description": "How to get a CMA licence in Saudi Arabia: the five securities activities, capital in force, fees, the ten-year licence term and the May 2026 draft.",
     "h1": "CMA <em>licences</em> for fintech and investment firms",
     "lede": "Securities business in or into Saudi Arabia needs Capital Market Authority authorisation. This page maps every CMA route, the capital and fees in force today, and the draft changes that are still pending.",
