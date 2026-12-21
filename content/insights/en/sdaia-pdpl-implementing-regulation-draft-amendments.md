@@ -120,7 +120,7 @@ Article 35, which asked SDAIA to license bodies issuing accreditation certificat
 
 Nothing in the draft binds anyone yet. Steps 1, 2, 4 and 8 are useful under the current Regulations; the others prepare for the draft, so there is less to do in the 60 days before an adopted text would take effect.
 
-1. Map where personal data is stored: production databases, backups, logs, data warehouses and vendor copies. Mark anything held only outside Saudi Arabia, and the legal basis for each transfer (Art. 23).
+1. Map where personal data is stored: production databases, backups, logs, data warehouses and vendor copies. Mark anything held only outside Saudi Arabia, and the legal basis for each transfer (Art. 23). The same map is the starting point for data classification; our [guide to SDAIA's draft Data Classification Policy](@/insights/sdaia-data-classification-policy-draft-amendment/) covers who that draft would reach.
 2. Check whether you are registered in the National Register of Controllers. If your core activity is processing customer data, you transfer data abroad or you process sensitive data, plan for registration being required (Art. 34).
 3. Prepare a version of the incident runbook in which every breach, damage or unauthorised access goes to SDAIA within 72 hours of becoming aware of it, ready to switch on if the text is adopted. Keep the separate harm test for telling customers (Art. 24).
 4. Log every rights request with its date and the 30-day deadline. Under the draft, a missed deadline would count as a refusal and open the door to a complaint (Art. 3).
