@@ -69,7 +69,7 @@ The CMA also points to clear disclosure of the forecasting methodology, the mate
 
 The financial adviser, when advising the issuer on these forecasts, must exercise the necessary professional due diligence to reach a reasonable opinion on them. That sits on top of the adviser's existing duty under OSCOs Article 21 to satisfy itself, after due diligence and enquiry, that the issuer meets all conditions for registration and offer.
 
-The draft linked this requirement to Article 27(b) of the OSCOs (the minimum contents of a share prospectus) and Article 82(a) and (b), which sit in Part 8 on the Parallel Market and cover the prospectus and the registration document. On our reading, the requirement therefore reaches Parallel Market filings as well as Main Market prospectuses; confirm against the final text.
+The draft linked this requirement to Article 27(b) of the OSCOs (the minimum contents of a share prospectus) and Article 82(a) and (b), which sit in Part 8 on the Parallel Market and cover the prospectus and the registration document. On our reading, the requirement therefore reaches Parallel Market filings as well as Main Market prospectuses; confirm against the final text. For the other conditions, and the changes proposed in two 2026 consultation drafts, see our guide to [Nomu listing requirements](@/insights/cma-nomu-parallel-market-draft-saudi-arabia/).
 
 ## What moved between the draft and the approval
 

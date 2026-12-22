@@ -64,7 +64,7 @@ The press release is a summary. Until the full circular is available, several po
 - Who counts as a "financial analyst" for the two-analyst threshold.
 - Whether the call may be held online, in person or both. The release says only that the company must state the means of holding it.
 - What a company must do if the 30 largest shareholders are invited and few or none attend.
-- Whether anything applies to companies listed outside the Main Market. Both the draft and the press release refer only to the Main Market.
+- Whether anything applies to companies listed outside the Main Market. Both the draft and the press release refer only to the Main Market. Our guide to [Nomu listing requirements](@/insights/cma-nomu-parallel-market-draft-saudi-arabia/) covers the disclosure changes proposed for that market.
 - The consequences of missing a deadline.
 
 If any of these points affects your plans, put the question to the CMA in writing and keep its reply on file. We will update this guide when the CMA publishes the circular or an English version.
