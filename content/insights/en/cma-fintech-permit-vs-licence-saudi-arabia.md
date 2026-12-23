@@ -58,7 +58,7 @@ The licensed list counted 245 institutions on 25 November, up from 243 in our 21
 | Custody | 69 |
 | Managing Investments (without operating funds) | 62 |
 
-Most institutions hold more than one activity, so the column does not add to 245. Of the 245 cards, 55 note an activity not yet commenced and four show "Suspended License".
+Most institutions hold more than one activity, so the column does not add to 245. Of the 245 cards, 55 note an activity not yet commenced and four show "Suspended License". For December counts and how long firms take to start, see our guide to the [CMA licensed companies list](@/insights/cma-licensed-companies-list-saudi-arabia/).
 
 > **How we counted** These are our counts of the CMA's own cards, read on 25 November 2026 and checked by a second, independent recount the same day. Each card's "last update" date is not its licence date, and the CMA announced two renames on 22 November (Sidra Capital is now BlueFiveSidra, Musharaka Alsafaqat is now Capital Partners), so compare names with care.
 

@@ -38,7 +38,7 @@ The [Permitted Fintechs](https://www.sama.gov.sa/en-US/Supervision/SandBox/Pages
 4. For a payments firm, note the licence expiration date and diarise it. Ask for the licence itself as well: the register shows only the PI or EMI label, with no Micro or Major status, no list of services and no conditions.
 5. For a bank, check that the entry does not say "Not yet operational".
 6. If the firm says it was licensed recently and is not listed, find its release in SAMA's news archive and record both dates. If it is neither listed nor announced, do not treat it as licensed by SAMA.
-7. Remember the register's scope. It covers SAMA's lists only, so a firm licensed by another authority, such as the Capital Market Authority, will not appear on it (see our comparison of [CMA FinTech permits and licences](@/insights/cma-fintech-permit-vs-licence-saudi-arabia/)).
+7. Remember the register's scope. It covers SAMA's lists only, so a firm licensed by another authority, such as the Capital Market Authority, will not appear on it (see our guide to the [CMA licensed companies list](@/insights/cma-licensed-companies-list-saudi-arabia/) and our comparison of [CMA FinTech permits and licences](@/insights/cma-fintech-permit-vs-licence-saudi-arabia/)).
 8. Save a dated copy of the entry for your onboarding file and repeat the check at renewal or contract review.
 
 A worked example from this month: SPL ANT SAUDI COMPANY is on the Payments list as an EMI with a licence that expires on 11 Oct 2031. SAMA announced the licence on 23 November, and the entry was not in our register snapshot until 5 December. A bank or merchant onboarding the firm between 23 and 29 November would have had only the SAMA release to file, which is why step 6 matters.
