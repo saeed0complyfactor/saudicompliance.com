@@ -1,6 +1,6 @@
 ---
 title: CMA Licensed Companies List 2026: Register Data and Checks
-h1: The CMA's <em>licensed companies list</em>: who is on it, and who has started business
+h1: The CMA's <em>licensed companies list:</em> who is on it, and who has started business
 description: The CMA licensed companies list held 246 institutions on 23 December 2026, with 57 cards marked as not fully started. How to read it and check a firm.
 date: 2026-12-23
 updated: 2026-12-23
