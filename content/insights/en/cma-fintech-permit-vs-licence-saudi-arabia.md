@@ -24,7 +24,7 @@ The CMA has also closed the Lab to some models. Its FinTech Lab FAQ says the Lab
 |---|---|---|
 | Equity crowdfunding | Lab not receiving applications; apply for a licence (FAQ). See [crowdfunding](@/licensing/crowdfunding-licence-saudi-arabia/) | Arranging |
 | Debt crowdfunding | Licence; Lab only for an innovative aspect (CMA_N_3862, 8 September 2025) | Arranging |
-| Robo-advisory | Licence (CMA_N_3994, 5 March 2026). See [robo-advisory](@/licensing/robo-advisory-licence/) | Managing Investments, or Managing Investments and Operating Funds |
+| Robo-advisory | Licence (CMA_N_3994, 5 March 2026). See [robo-advisory](@/licensing/robo-advisory-licence/) and [where 16 permit holders are now](@/insights/robo-advisor-permit-or-licence-saudi-arabia/) | Managing Investments, or Managing Investments and Operating Funds |
 | Fund distribution platforms | Both routes exist: the CMA Glossary covers platforms set up by licensed financial market institutions and platforms holding a FinTech permit | Ask the CMA which licence your model needs |
 | Social trading, AI in advisory, stock ownership transfer | On the live Lab list; we found no CMA statement moving these models into a licence | Ask the CMA which route applies |
 

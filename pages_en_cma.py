@@ -155,8 +155,8 @@ PAGES = [
             ["17", "Permits granted by October 2021", "CMA press release"],
             ["53", "Permits granted from 2018 to the first half of 2024", "CMA press release, 5 December 2024"],
             ["68", "Permits by the end of the second quarter of 2025, with 50 firms registered and 36 operating", "September 2025 press release (not a CMA publication)"],
-            ["45", "Companies on the CMA's live \"Authorized FinTech Test Companies\" list", "CMA website, page modified 19 July 2026"],
-        ], "note": "The first three figures are cumulative permit totals since 2018. The 45 is a count of companies currently listed. A cumulative total keeps permits that have since ended, been cancelled or been replaced by a full licence, so the two series should not be compared as if they measured the same thing."},
+            ["44", "Companies on the CMA's live \"Authorized FinTech Test Companies\" list", "CMA website, read 24 December 2026"],
+        ], "note": "The first three figures are cumulative permit totals since 2018. The 44 is a count of companies currently listed. A cumulative total keeps permits that have since ended, been cancelled or been replaced by a full licence, so the two series should not be compared as if they measured the same thing."},
         {"type": "prose", "h2": "What firms test in the Lab", "body": [
             "The live list covers debt instruments, fund distribution, robo-advisory, social trading, artificial intelligence in advisory, and a model the CMA calls \"Stock Ownership Transfer\". Earlier permits, listed in 2021, covered equity crowdfunding, robo-advisory, debt instruments, social trading and a platform using distributed ledger technology to arrange and offer securities and provide custody.",
             "The CMA's list does not describe the technology behind the Stock Ownership Transfer model, and the CMA has issued no rules on tokenisation. A Lab permit is a test permission for a named product. It does not create a digital-asset licence.",
@@ -167,6 +167,8 @@ PAGES = [
             ["8 December 2025", "Sindbad.Tech completed the commencement requirements for its AI-in-advisory permit (Board decision 27 November 2023)", "CMA_N_3947"],
             ["30 July 2026", "Tatwir Aliddikhar robo-advisory permit cancelled at the company's request", "CMA_N_4095"],
             ["31 August 2026", "Lamha Tanbu completed the commencement requirements for its AI-in-advisory permit (Board decision 14 May 2025)", "CMA_N_4110"],
+            ["26 November 2026", "MoneyDo Arabia completed the commencement requirements for its fund distribution permit (Board decision 12 May 2025)", "CMA_N_4165"],
+            ["23 December 2026", "Awqef completed the commencement requirements for its robo-advisory permit (Board decision 26 August 2024)", "CMA_N_4177"],
         ]},
         {"type": "prose", "h2": "The April 2026 draft update is not adopted", "body": [
             "On 26 April 2026 the CMA consulted on new FinTech Experimental Permit Instructions (CMA_N_4030, consultation closed 27 May 2026). The FinTech Lab page still links only the 2021 Instructions, and we found no approval announcement, so the 2021 text governs applications today.",
@@ -176,7 +178,7 @@ PAGES = [
             ("Do we need a Saudi company to apply?", "Not to apply. Establishing a Saudi commercial entity is one of the commencement-of-business requirements you must meet after the permit is granted and before the CMA approves your start. Allow time for <a href=\"@/incorporation/\">incorporation</a> in your plan."),
             ("Can the permit be extended beyond two years?", "Only in exceptional cases, and the request must reach the CMA at least three months before expiry. Most firms should plan to be ready for a full licence or an orderly exit when the two years end."),
             ("Is there a fee for the permit?", "There is no fee under the current 2021 Instructions. The April 2026 draft would give the CMA power to charge one, but that draft has not been adopted."),
-            ("When should we skip the Lab and apply for a licence?", "When the product already fits an existing licensed activity and can meet the full rules. Debt-instrument crowdfunding and robo-advisory now have licence routes, and the CMA expects mature, compliant products to apply for a CMI licence rather than a permit."),
+            ("When should we skip the Lab and apply for a licence?", "When the product already fits an existing licensed activity and can meet the full rules. Debt-instrument crowdfunding and robo-advisory now have licence routes, and the CMA expects mature, compliant products to apply for a CMI licence rather than a permit. See <a href=\"@/insights/robo-advisor-permit-or-licence-saudi-arabia/\">how the choice works for a robo-advisor</a>."),
         ]},
     ],
     "sources": [
@@ -388,7 +390,7 @@ PAGES = [
     "blocks": [
         {"type": "prose", "h2": "What changed in March 2026", "body": [
             "The CMA published a draft robo-advisory framework on 26 August 2025 (CMA_N_3852) and closed the consultation on 24 September 2025. On 5 March 2026 it announced Board approval (CMA_N_3994), with the amended CMIR and Glossary linked from the announcement. The Glossary amendment is Resolution 1-26-2026 of 2 March 2026. The CMIR file linked from the announcement cites Resolution 2-3-2026 of 7 January 2026, so the approval date and the announcement date differ.",
-            "Before the framework, robo-advisory ran through the <a href=\"@/licensing/cma-fintech-experimental-permit/\">FinTech Lab</a>: it was among the permit models listed in 2021, and robo-advisory firms are still on the CMA's live list of test companies.",
+            "Before the framework, robo-advisory ran through the <a href=\"@/licensing/cma-fintech-experimental-permit/\">FinTech Lab</a>: it was among the permit models listed in 2021, and robo-advisory firms are still on the CMA's live list of test companies. Our guide to <a href=\"@/insights/robo-advisor-permit-or-licence-saudi-arabia/\">the permit or licence choice for a robo-advisor</a> traces what happened to 16 of them.",
         ]},
         {"type": "prose", "h2": "How the CMA defines it", "body": [
             "The Glossary defines a robo-advisory service as a licensed CMI's use of algorithms and modern technology to manage clients' investments according to pre-determined investment strategies, \"with no or limited human intervention\".",
@@ -404,8 +406,8 @@ PAGES = [
             "No concentration in a single asset or a single issuer.",
             "Foreign securities only where they are supervised by a regulator with standards at least equivalent to the CMA's.",
             "Fair, clear disclosure on the platform of the role the algorithms play and the risks involved.",
-            "Advance notice to the CMA of portfolio strategies and of material updates to them.",
-            "Controls over algorithm integrity, with periodic testing completed at least 10 days before a strategy is offered to clients.",
+            "Notice to the CMA of portfolio strategies, and of any updates to them, at least 10 days before clients can use them (Annex 3.2, item VIII).",
+            "Controls over the algorithms, with ongoing testing and an annual test by an independent party (Art 55(e)).",
             "Disclosure of the track record since inception, net of actual expenses, published on the firm's website.",
             "A registered IT Officer, kept registered at all times.",
         ]},
@@ -427,15 +429,15 @@ PAGES = [
         {"type": "steps", "h2": "From licence to launch", "items": [
             ("Hold the right licence", "A Managing licence, either new or as a variation of an existing CMI licence. See the <a href=\"@/licensing/cma-licences/\">CMA licences hub</a> for the route map."),
             ("Register the IT Officer", "File the registration through the CMA portal along with the CEO, CFO, Compliance Officer and MLRO."),
-            ("Notify the strategies", "Give the CMA advance notice of each portfolio strategy, and of material updates later."),
-            ("Test the algorithms", "Run and document integrity testing at least 10 days before the strategy is offered to clients."),
+            ("Notify the strategies", "Notify the CMA of each portfolio strategy, and of any later update, at least 10 days before clients can use it."),
+            ("Test the algorithms", "Run and document the algorithm tests before you send the notice, and book the annual independent test."),
             ("Publish the disclosures", "Explain the algorithms' role and the risks on the platform, and publish the track record since inception net of actual expenses."),
         ]},
         {"type": "faq", "h2": "Common questions", "items": [
             ("Is there a separate robo-advisory licence?", "No. Robo-advisory is a service that only CMIs licensed for Managing Investments, or Managing Investments and Operating Funds, may offer."),
             ("Can an advising-only firm run a robo-advisor?", "No. The service manages client investments with discretion, which needs a Managing licence and one of the legal forms in CMIR Art 6(f)."),
             ("Can robo portfolios hold foreign securities?", "Yes, if the securities are supervised by a regulator whose standards are at least equivalent to the CMA's. Concentration in a single asset or issuer is not allowed."),
-            ("How far ahead of launch must we test the algorithms?", "Testing must be done at least 10 days before a strategy is offered to clients, and the CMA must have had advance notice of the strategy."),
+            ("How far ahead of launch must we test the algorithms?", "The Regulations set no separate deadline for testing. They require notice of the strategy to the CMA at least 10 days before clients can use it. The CMA's March 2026 announcement applies the ten days to testing, so finish the tests before you send the notice."),
         ]},
     ],
     "sources": [
