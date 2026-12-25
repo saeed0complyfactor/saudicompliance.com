@@ -3,7 +3,7 @@ title: Saudi Arabia Financial Regulators: Who Licenses What (2026)
 h1: Saudi Arabia's financial regulators: who <em>licenses</em> what (2026)
 description: Saudi Arabia financial regulators explained: SAMA licenses payments, lending and banks, the CMA securities, the IA insurance. No crypto licence exists.
 date: 2026-10-11
-updated: 2026-12-01
+updated: 2026-12-25
 hero: riyadh-aerial
 service: @/licensing/
 service_label: Licence selection and application support
@@ -122,7 +122,7 @@ If the customer ends up with money, a payment, a stored balance or a loan, SAMA 
 
 The Insurance Authority (IA, هيئة التأمين) was created by Council of Ministers Decision No. 85 dated 28/1/1445H. On 22 November 2023 SAMA's Governor [congratulated it](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-997.aspx) on commencing its duties, and the IA states it became the insurance regulator from 23 November 2023. The core law is still the Cooperative Insurance Companies Control Law (Royal Decree M/32, 1424H), and SAMA-era insurance rules apply until the IA replaces them.
 
-An insurtech that distributes insurance will usually need IA licensing as an intermediary (law-firm summaries list brokers, agents and online aggregators), or a place in the IA's [Insurance Lab sandbox](https://www.ia.gov.sa/Regulations/Insurance%20Regulatory%20Sandbox%20Framework%20%28Insurance%20Lab%29.pdf), launched in September 2024. The [insurance aggregation rules](https://rulebook.sama.gov.sa/en/entiresection/7902) SAMA issued in 2020 remain on the SAMA Rulebook. A draft new Insurance Law was consulted on until July 2025, and we have found no evidence of its enactment. See our [Insurance Authority licence guide](@/licensing/insurance-authority-licence/).
+An insurtech that distributes insurance will usually need IA licensing as an intermediary (broker, agency or online aggregator), or a place in the IA's [Insurance Lab sandbox](https://www.ia.gov.sa/Regulations/Insurance%20Regulatory%20Sandbox%20Framework%20%28Insurance%20Lab%29.pdf), approved in January 2026. The Lab accepts only activities that IA rules do not already regulate. Our guide to [which insurtech licence fits your model](@/insights/insurtech-licence-saudi-arabia/) compares the routes and their capital. A draft new Insurance Law was consulted on until July 2025, and we have found no evidence of its enactment. See our [Insurance Authority licence guide](@/licensing/insurance-authority-licence/).
 
 ## REGA runs the proptech sandbox, including tokenization pilots
 
@@ -240,7 +240,7 @@ Before anything else, a founder needs to know which licence the model needs and 
 - [SAMA Rulebook: Guidance on Anti-Money Laundering and Combating Terrorist Financing](https://rulebook.sama.gov.sa/en/guidance-anti-money-laundering-and-combating-terrorist-financing)
 - [SAMA Rulebook: Rules for the Implementation of Targeted Financial Sanctions](https://rulebook.sama.gov.sa/en/rules-implementation-targeted-financial-sanctions)
 - [SAMA: Governor congratulates the Insurance Authority on commencing its duties (22 November 2023)](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-997.aspx)
-- [SAMA Rulebook: Rules Governing Insurance Aggregation Activities](https://rulebook.sama.gov.sa/en/entiresection/7902)
+- [Insurance Authority: Licensing Guidelines and Minimum Criteria](https://www.ia.gov.sa/Licenses/Licensing%20Guidelines%20and%20Minimum%20Criteria.docx)
 - [SAMA: Banking and Financial Disputes Ombudsman Center](https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-728.aspx)
 - [SAMA: Virtual currencies are not regulated in the Kingdom (12 August 2018)](https://sama.gov.sa/en-US/MediaCenter/News/Pages/news12082018.aspx)
 - [CMA: Capital Market Authority website](https://cma.gov.sa)
