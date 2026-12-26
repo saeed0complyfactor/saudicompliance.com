@@ -3,18 +3,18 @@ title: Nomu Listing Requirements: What the 2026 Drafts Change
 h1: Nomu listing requirements: <em>what the 2026 drafts change</em>
 description: Nomu listing requirements today, and what two 2026 drafts propose: a SAR 300m floor for exit offers, loss disclosures and Main Market profit tests.
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-26
 draft: false
 hero: faisaliyah
 service: @/ongoing-compliance/
 service_label: Ongoing compliance support
 tags: CMA, Nomu
 ---
-Two consultation drafts would change Nomu listing requirements, and comments on both close on 25 December 2026. Under them, a company offering shares on Nomu so that existing shareholders can sell would need an expected market value of at least SAR 300 million, against SAR 50 million for an offer today. Nomu companies would face new disclosures for accumulated losses of any size, a published corrective plan at 20% of capital, and possible suspension after three financial years at 50%. Moving to the Main Market would depend on two years of operating profit plus a net profit or revenue growth test, instead of market value.
+Two consultation drafts would change Nomu listing requirements, and the comment period on both ended on 25 December 2026. Under them, a company offering shares on Nomu so that existing shareholders can sell would need an expected market value of at least SAR 300 million, against SAR 50 million for an offer today. Nomu companies would face new disclosures for accumulated losses of any size, a published corrective plan at 20% of capital, and possible suspension after three financial years at 50%. Moving to the Main Market would depend on two years of operating profit plus a net profit or revenue growth test, instead of market value.
 
-As of 23 December 2026 both texts are consultation drafts. Neither is in force, and neither states a start date.
+As of 26 December 2026 both texts are still drafts and no final version has been announced. Neither is in force, and neither states a start date.
 
-> **Key takeaways** One draft comes from the Capital Market Authority (CMA) and covers loss disclosures, corrective plans, use of proceeds, due diligence and lock-ups. The other comes from the Saudi Exchange and covers market value, suspension, delisting and the conditions and disclosures for transfer to the Main Market. They have separate comment channels. Two other changes are already approved. On 2 November 2026 the CMA announced that its Board had approved mandatory prospectus forecasts, effective from publication, and on our reading these reach Nomu filings. On 21 December 2026 the CMA announced that its Board had approved new board report requirements: they become mandatory for Nomu companies with the first board report issued after 31 December 2027, but some of the disclosures already apply.
+> **Key takeaways** One draft comes from the Capital Market Authority (CMA) and covers loss disclosures, corrective plans, use of proceeds, due diligence and lock-ups. The other comes from the Saudi Exchange and covers market value, suspension, delisting and the conditions and disclosures for transfer to the Main Market. They had separate comment channels. Two other changes are already approved. On 2 November 2026 the CMA announced that its Board had approved mandatory prospectus forecasts, effective from publication, and on our reading these reach Nomu filings. On 21 December 2026 the CMA announced that its Board had approved new board report requirements: they become mandatory for Nomu companies with the first board report issued after 31 December 2027, but some of the disclosures already apply.
 
 | Topic | Rule today | Proposed in the drafts (not in force) |
 |---|---|---|
@@ -46,19 +46,19 @@ Different conditions apply to special purpose acquisition companies. The Exchang
 
 One change to the prospectus has already been approved and applies from its publication. On 2 November 2026 the CMA [announced](https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_4147.aspx) that its Board had approved provisions, effective from the date of their publication, requiring issuers to include financial forecasts in the prospectus and the registration document. For shares, the registration document is a Part 8 (Parallel Market) document, so on our reading the requirement reaches Nomu filings. Our guide to the [CMA's 2026 IPO rules](@/insights/cma-ipo-rules-2026-saudi-arabia/) covers the detail.
 
-## Two drafts, two issuing bodies, two places to comment
+## Two drafts from two issuing bodies
 
 | Item | CMA draft | Saudi Exchange draft |
 |---|---|---|
 | Title | [Regulatory Provisions for the Parallel Market (Nomu)](https://cma.gov.sa/RulesRegulations/Consulting/Documents/the_Regulatory_Provisions_for_the_Parallel_Market_ar.pdf) (مشروع الأحكام التنظيمية لتطوير السوق الموازية) | [Draft Regulatory Provisions Relating to the Exchange Rules and Procedures](https://www.saudiexchange.sa/wps/wcm/connect/8935501d-6f68-416a-8278-52801850503c/Draft+Regulatory+Provisions+to+Enhance+the+Parallel+Market.pdf?MOD=AJPERES) (مشروع الأحكام التنظيمية المتعلقة بقواعد وإجراءات السوق) |
 | Published | 25 November 2026 | 25 November 2026 |
-| Comments close | 25 December 2026 (16/07/1448H) | 25 December 2026 (16/07/1448H) |
-| How to comment | [Istitlaa](https://istitlaa.scbc.gov.sa/ar/Trade/CMA/TheDraftRegulatoryProvisionsforDevelopingthe/Pages/default.aspx) platform | Email to Public.Consultation@tadawulgroup.sa |
+| Comments closed | 25 December 2026 (16/07/1448H) | 25 December 2026 (16/07/1448H) |
+| Comment channel | [Istitlaa](https://istitlaa.scbc.gov.sa/ar/Trade/CMA/TheDraftRegulatoryProvisionsforDevelopingthe/Pages/default.aspx) platform | Email to Public.Consultation@tadawulgroup.sa |
 | Language of the draft | Arabic | Arabic and English |
 | Works alongside | OSCOs and the accumulated losses procedures | Listing Rules |
-| Status on 23 December 2026 | Consultation, open, 67 comments on Istitlaa | Consultation, open |
+| Status on 26 December 2026 | Draft; consultation finished, 85 comments on Istitlaa, no results report yet | Draft; comment period ended 25 December 2026 |
 
-The split matters if you plan to respond. A comment on the SAR 300 million floor or the transfer tests belongs with the Exchange, because those provisions are in its draft. The CMA's [announcement](https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_4160.aspx) summarises both texts but does not mention the SAR 300 million figure, so a reader who stops there will miss it.
+The split matters when you track the outcome. The SAR 300 million floor and the transfer tests are in the Exchange's draft, so look for the final version of those in the Exchange's rules. The CMA's [announcement](https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_4160.aspx) summarises both texts but does not mention the SAR 300 million figure, so a reader who stops there will miss it.
 
 We read the CMA draft in Arabic and the Exchange draft in both languages. Our account of the CMA draft rests on our own translation.
 
@@ -69,7 +69,7 @@ The Exchange draft would raise the expected market value from SAR 50 million to 
 - an offer made for the purpose of exit, where existing shareholders sell
 - an offer that combines an exit with a capital increase
 
-That matches the general SAR 300 million minimum for listing shares on the Main Market. The draft does not mention offers that only raise new capital, or direct listings, so on our reading those would stay at SAR 50 million and SAR 100 million. The new floor is stated to be "subject to" Article 43(g), the paragraph that contains the discretion to accept a lower value. Whether that discretion would survive for exit offers is worth asking in a comment.
+That matches the general SAR 300 million minimum for listing shares on the Main Market. The draft does not mention offers that only raise new capital, or direct listings, so on our reading those would stay at SAR 50 million and SAR 100 million. The new floor is stated to be "subject to" Article 43(g), the paragraph that contains the discretion to accept a lower value. The draft does not say whether that discretion would survive for exit offers.
 
 The CMA draft adds a second condition. An issuer that registers its shares on Nomu to sell existing holders' shares, with or without new shares, would have to submit a financial due diligence report and a legal due diligence report. This one is wider than the market value floor: it also covers registering shares without an offer. The current application document list in Article 80 of the OSCOs has neither.
 
@@ -117,7 +117,7 @@ The Exchange draft would remove the SAR 200 million average market value test (L
 | Profit | Average net profit of at least SAR 30 million, excluding non-recurring profits |
 | Growth | Average annual revenue above SAR 200 million, with average annual growth of 20% or more |
 
-The growth route still needs operating profit. A payments company with revenue of SAR 190 million and then SAR 230 million would average SAR 210 million and grow by about 21% between the two years, but it would not qualify if it made an operating loss in either year. The draft does not say whether growth in the first year is measured against the year before it. That is another point for a comment.
+The growth route still needs operating profit. A payments company with revenue of SAR 190 million and then SAR 230 million would average SAR 210 million and grow by about 21% between the two years, but it would not qualify if it made an operating loss in either year. The draft does not say whether growth in the first year is measured against the year before it. Check that point in the final text.
 
 The draft would change these items and leave the other Article 46 conditions of the Listing Rules in place. A company would still need two calendar years on Nomu, no accumulated losses, no qualified, adverse or disclaimed audit opinion, no trading suspension in the previous 12 months (with one exception for capital reductions and reverse splits), at least 200 public shareholders and 30% public ownership. A company that has gone through a material restructuring must also wait one financial year.
 
@@ -166,9 +166,9 @@ The last point has immediate effect. The announcement does not give the circular
 3. Reconcile actual spending against the prospectus, line by line, and note any difference near 5%.
 4. If a Main Market move is planned, run the two-year profit and revenue tests before spending on advisers.
 
-### If you want to comment
+### While you wait for the final texts
 
-Send points on loss disclosures, corrective plans, use of proceeds, due diligence and lock-ups through Istitlaa. Send points on market value, suspension and transfer, including transfer disclosures, to the Exchange by email. Both close on 25 December 2026. Transitional terms are a good subject: neither draft says how it would treat companies that are already listed with losses, or offers already in preparation.
+Watch CMA announcements for loss disclosures, corrective plans, use of proceeds, due diligence and lock-ups. Watch the Exchange's market news for market value, suspension and transfer, including transfer disclosures. Read the transitional terms first: neither draft says how it would treat companies that are already listed with losses, or offers already in preparation.
 
 Next, the CMA says it will study all the comments before approving a final version. It gives no date. Until final texts take effect, the current OSCOs, Listing Rules and loss procedures apply. Saudi Compliance can help a licensed fintech build the [reporting calendar](@/ongoing-compliance/) that a listing would require. This guide is general information, not legal or investment advice.
 

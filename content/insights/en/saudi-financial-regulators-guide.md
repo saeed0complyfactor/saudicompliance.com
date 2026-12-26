@@ -3,7 +3,7 @@ title: Saudi Arabia Financial Regulators: Who Licenses What (2026)
 h1: Saudi Arabia's financial regulators: who <em>licenses</em> what (2026)
 description: Saudi Arabia financial regulators explained: SAMA licenses payments, lending and banks, the CMA securities, the IA insurance. No crypto licence exists.
 date: 2026-10-11
-updated: 2026-12-25
+updated: 2026-12-26
 hero: riyadh-aerial
 service: @/licensing/
 service_label: Licence selection and application support
@@ -132,7 +132,7 @@ The framework does not name tokenization, but REGA's second sandbox edition, lau
 
 ## SDAIA, the NCA and CST set the data, cyber and cloud rules
 
-The Saudi Data & AI Authority (SDAIA, الهيئة السعودية للبيانات والذكاء الاصطناعي) enforces the Personal Data Protection Law (Royal Decree M/19 dated 9/2/1443H), fully enforceable since 14 September 2024. The [National Data Governance Platform](https://dgp.sdaia.gov.sa) handles controller registration, and breaches must be reported to SDAIA within 72 hours. SDAIA's draft amendments to the Implementing Regulations, [open for comment on Istitlaa](https://istitlaa.scbc.gov.sa/en/Transportation/NDMO/IRofPDPLAmendments2/Pages/default.aspx) until 5 November 2026, would make in-Kingdom storage the default and controller registration mandatory more widely; our [guide to the draft](@/insights/sdaia-pdpl-implementing-regulation-draft-amendments/) has the detail. See our [PDPL compliance guide](@/pdpl-compliance-saudi-arabia/).
+The Saudi Data & AI Authority (SDAIA, الهيئة السعودية للبيانات والذكاء الاصطناعي) enforces the Personal Data Protection Law (Royal Decree M/19 dated 9/2/1443H), fully enforceable since 14 September 2024. The [National Data Governance Platform](https://dgp.sdaia.gov.sa) handles controller registration, and breaches must be reported to SDAIA within 72 hours. SDAIA's draft amendments to the Implementing Regulations, [published for comment on Istitlaa](https://istitlaa.scbc.gov.sa/en/Transportation/NDMO/IRofPDPLAmendments2/Pages/default.aspx) from 6 October to 5 November 2026 and not yet approved, would make in-Kingdom storage the default and controller registration mandatory more widely; our [guide to the draft](@/insights/sdaia-pdpl-implementing-regulation-draft-amendments/) has the detail. See our [PDPL compliance guide](@/pdpl-compliance-saudi-arabia/).
 
 The National Cybersecurity Authority (NCA, الهيئة الوطنية للأمن السيبراني) issues the [Essential Cybersecurity Controls](https://nca.gov.sa/en/regulatory-documents/controls-list/ecc/) (ECC-2:2024) and [Cloud Cybersecurity Controls](https://nca.gov.sa/en/regulatory-documents/controls-list/ccc/) (CCC-2:2024). The ECC binds government entities and operators of critical national infrastructure, and the CCC extends those controls to cloud providers and tenants. Most fintechs meet cyber duties through SAMA's Cyber Security Framework or CMA rules, but bank and government clients often ask for ECC alignment, and SAMA's digital-only bank guidelines require compliance with NCA rules.
 

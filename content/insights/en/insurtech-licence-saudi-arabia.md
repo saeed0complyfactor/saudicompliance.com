@@ -3,7 +3,7 @@ title: Insurtech in Saudi Arabia: Which Licence Fits Your Model?
 h1: Insurtech in Saudi Arabia: <em>which licence</em> fits your model?
 description: Insurtech in Saudi Arabia needs an Insurance Authority licence. Match your model to aggregator, broker, agent, MGA or sandbox, with minimum capital.
 date: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 draft: false
 hero: riyadh-night
 service: @/licensing/insurance-authority-licence/
@@ -143,7 +143,7 @@ The Insurtech Rules set operating duties that affect how you build the product, 
 - The company must follow the anti-money laundering and counter-terrorism financing laws (Article 1), and identify and verify each client through a reliable source (Articles 7 and 12).
 - Material changes to what you filed, such as capital, partners or activity, need prior approval (Article 12). A funding round can trigger this.
 - Information exchanged with clients electronically must be hosted and stored in Saudi Arabia (Article 8).
-- Services are provided through two-factor authentication, and an SMS one-time password must be one of the factors (Article 9).
+- Services are provided through two-factor authentication, and text messaging must be one of the factors (Article 9; the English text specifies an SMS one-time password, the Arabic does not).
 - From the initial licence, the company files a monthly summary of operations and a monthly risk report, and reports cyber incidents immediately (Article 5).
 - Advertising the licensed activity needs prior approval at that stage (Article 5).
 - A quarterly report covers technology, security, transaction volume, clients and complaints (Article 12).

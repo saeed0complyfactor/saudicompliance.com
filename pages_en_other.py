@@ -306,7 +306,7 @@ PAGES = [
     "stage": None,
     "hero": "riyadh-night",
     "title": "Crypto Regulation in Saudi Arabia (2026): What Is Allowed",
-    "description": "Crypto regulation in Saudi Arabia, October 2026: no VASP licence or crypto rulebook, FATF lists KSA as prohibiting VASPs, and the routes firms use instead.",
+    "description": "Crypto regulation in Saudi Arabia: there is no VASP licence or crypto rulebook, FATF lists KSA as prohibiting VASPs, and which routes firms can use.",
     "h1": "Crypto in Saudi Arabia: the <em>straight answer</em>",
     "lede": "As of October 2026 Saudi Arabia has no licensing regime for virtual asset service providers and no published crypto-asset rulebook. FATF records the Kingdom as having explicitly prohibited virtual assets and VASPs. Here is what the record shows and the routes firms use instead.",
     "blocks": [
